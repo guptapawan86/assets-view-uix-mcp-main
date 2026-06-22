@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "aem-assets-extension-generator": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/assets-view-uix-mcp/dist/mcp-tools.js"
+      ]
+    }
+  }
+}

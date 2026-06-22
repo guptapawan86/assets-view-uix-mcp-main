@@ -1,0 +1,20 @@
+{
+  "name": "dm-custom-domain-urls",
+  "id": "aem-assets-details-1",
+  "description": "AEM Assets View Extension - dm-custom-domain-urls",
+  "version": "1.0.0",
+  "engines": {
+    "aio-cli": ">=10.0.0"
+  },
+  "keywords": [
+    "aem",
+    "assets",
+    "extension",
+    "uix"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "extensionPoints": [
+    "aem/assets/details/1"
+  ]
+}

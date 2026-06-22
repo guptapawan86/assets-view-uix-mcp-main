@@ -1,0 +1,33 @@
+{
+  "name": "dm-custom-domain-urls",
+  "version": "1.0.0",
+  "description": "AEM Assets View Extension - dm-custom-domain-urls",
+  "author": "",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "jest --passWithNoTests --testPathIgnorePatterns web-src",
+    "dev": "aio app dev",
+    "build": "aio app build",
+    "deploy": "aio app deploy",
+    "undeploy": "aio app undeploy"
+  },
+  "dependencies": {
+    "@adobe/aio-sdk": "^5.0.0",
+    "@adobe/uix-guest": "^1.0.0",
+    "@adobe/react-spectrum": "^3.0.0",
+    "chalk": "^4.0.0",
+    "js-yaml": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "react-error-boundary": "^4.0.0"
+  },
+  "devDependencies": {
+    "@adobe/eslint-config-aio-lib-config": "^3.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0"
+  },
+  "engines": {
+    "node": "^18 || ^20"
+  }
+}

@@ -1,0 +1,25 @@
+$schema: https://unpkg.com/@adobe/aio-schemas@latest/schemas/aio.schema.json
+actions: actions
+web: web-src
+runtimeManifest:
+  packages:
+    aem-assets-details-1:
+      license: Apache-2.0
+      actions:
+        fetch-renditions:
+          function: actions/fetch-renditions/index.js
+          web: 'yes'
+          runtime: 'nodejs:18'
+          inputs:
+            LOG_LEVEL: debug
+            DELIVERY_BUCKET: $DELIVERY_BUCKET
+            DELIVERY_DOMAIN: $DELIVERY_DOMAIN
+          annotations:
+            require-adobe-auth: true
+            final: true
+operations:
+  view:
+    - type: web
+      impl: index.html
+hooks:
+  post-deploy: hooks/post-deploy.js
